@@ -1,0 +1,555 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		3FDBE6082ECCC48700A9EEC9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3FDBE5F22ECCC48500A9EEC9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3FDBE5F92ECCC48500A9EEC9;
+			remoteInfo = "Edutainment App";
+		};
+		3FDBE6122ECCC48700A9EEC9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3FDBE5F22ECCC48500A9EEC9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3FDBE5F92ECCC48500A9EEC9;
+			remoteInfo = "Edutainment App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3FDBE5FA2ECCC48500A9EEC9 /* Edutainment App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Edutainment App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FDBE6072ECCC48700A9EEC9 /* Edutainment AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Edutainment AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FDBE6112ECCC48700A9EEC9 /* Edutainment AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Edutainment AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3FDBE5FC2ECCC48500A9EEC9 /* Edutainment App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Edutainment App";
+			sourceTree = "<group>";
+		};
+		3FDBE60A2ECCC48700A9EEC9 /* Edutainment AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Edutainment AppTests";
+			sourceTree = "<group>";
+		};
+		3FDBE6142ECCC48700A9EEC9 /* Edutainment AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Edutainment AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3FDBE5F72ECCC48500A9EEC9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FDBE6042ECCC48700A9EEC9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FDBE60E2ECCC48700A9EEC9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3FDBE5F12ECCC48500A9EEC9 = {
+			isa = PBXGroup;
+			children = (
+				3FDBE5FC2ECCC48500A9EEC9 /* Edutainment App */,
+				3FDBE60A2ECCC48700A9EEC9 /* Edutainment AppTests */,
+				3FDBE6142ECCC48700A9EEC9 /* Edutainment AppUITests */,
+				3FDBE5FB2ECCC48500A9EEC9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3FDBE5FB2ECCC48500A9EEC9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3FDBE5FA2ECCC48500A9EEC9 /* Edutainment App.app */,
+				3FDBE6072ECCC48700A9EEC9 /* Edutainment AppTests.xctest */,
+				3FDBE6112ECCC48700A9EEC9 /* Edutainment AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3FDBE5F92ECCC48500A9EEC9 /* Edutainment App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FDBE61B2ECCC48700A9EEC9 /* Build configuration list for PBXNativeTarget "Edutainment App" */;
+			buildPhases = (
+				3FDBE5F62ECCC48500A9EEC9 /* Sources */,
+				3FDBE5F72ECCC48500A9EEC9 /* Frameworks */,
+				3FDBE5F82ECCC48500A9EEC9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3FDBE5FC2ECCC48500A9EEC9 /* Edutainment App */,
+			);
+			name = "Edutainment App";
+			packageProductDependencies = (
+			);
+			productName = "Edutainment App";
+			productReference = 3FDBE5FA2ECCC48500A9EEC9 /* Edutainment App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3FDBE6062ECCC48700A9EEC9 /* Edutainment AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FDBE61E2ECCC48700A9EEC9 /* Build configuration list for PBXNativeTarget "Edutainment AppTests" */;
+			buildPhases = (
+				3FDBE6032ECCC48700A9EEC9 /* Sources */,
+				3FDBE6042ECCC48700A9EEC9 /* Frameworks */,
+				3FDBE6052ECCC48700A9EEC9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3FDBE6092ECCC48700A9EEC9 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3FDBE60A2ECCC48700A9EEC9 /* Edutainment AppTests */,
+			);
+			name = "Edutainment AppTests";
+			packageProductDependencies = (
+			);
+			productName = "Edutainment AppTests";
+			productReference = 3FDBE6072ECCC48700A9EEC9 /* Edutainment AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3FDBE6102ECCC48700A9EEC9 /* Edutainment AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FDBE6212ECCC48700A9EEC9 /* Build configuration list for PBXNativeTarget "Edutainment AppUITests" */;
+			buildPhases = (
+				3FDBE60D2ECCC48700A9EEC9 /* Sources */,
+				3FDBE60E2ECCC48700A9EEC9 /* Frameworks */,
+				3FDBE60F2ECCC48700A9EEC9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3FDBE6132ECCC48700A9EEC9 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3FDBE6142ECCC48700A9EEC9 /* Edutainment AppUITests */,
+			);
+			name = "Edutainment AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "Edutainment AppUITests";
+			productReference = 3FDBE6112ECCC48700A9EEC9 /* Edutainment AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3FDBE5F22ECCC48500A9EEC9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					3FDBE5F92ECCC48500A9EEC9 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					3FDBE6062ECCC48700A9EEC9 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 3FDBE5F92ECCC48500A9EEC9;
+					};
+					3FDBE6102ECCC48700A9EEC9 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 3FDBE5F92ECCC48500A9EEC9;
+					};
+				};
+			};
+			buildConfigurationList = 3FDBE5F52ECCC48500A9EEC9 /* Build configuration list for PBXProject "Edutainment App" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3FDBE5F12ECCC48500A9EEC9;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3FDBE5FB2ECCC48500A9EEC9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3FDBE5F92ECCC48500A9EEC9 /* Edutainment App */,
+				3FDBE6062ECCC48700A9EEC9 /* Edutainment AppTests */,
+				3FDBE6102ECCC48700A9EEC9 /* Edutainment AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3FDBE5F82ECCC48500A9EEC9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FDBE6052ECCC48700A9EEC9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FDBE60F2ECCC48700A9EEC9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3FDBE5F62ECCC48500A9EEC9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FDBE6032ECCC48700A9EEC9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FDBE60D2ECCC48700A9EEC9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3FDBE6092ECCC48700A9EEC9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3FDBE5F92ECCC48500A9EEC9 /* Edutainment App */;
+			targetProxy = 3FDBE6082ECCC48700A9EEC9 /* PBXContainerItemProxy */;
+		};
+		3FDBE6132ECCC48700A9EEC9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3FDBE5F92ECCC48500A9EEC9 /* Edutainment App */;
+			targetProxy = 3FDBE6122ECCC48700A9EEC9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3FDBE6192ECCC48700A9EEC9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3FDBE61A2ECCC48700A9EEC9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3FDBE61C2ECCC48700A9EEC9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "me.Forshee.Hunter.Edutainment-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3FDBE61D2ECCC48700A9EEC9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "me.Forshee.Hunter.Edutainment-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3FDBE61F2ECCC48700A9EEC9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "me.Forshee.Hunter.Edutainment-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Edutainment App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Edutainment App";
+			};
+			name = Debug;
+		};
+		3FDBE6202ECCC48700A9EEC9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "me.Forshee.Hunter.Edutainment-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Edutainment App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Edutainment App";
+			};
+			name = Release;
+		};
+		3FDBE6222ECCC48700A9EEC9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "me.Forshee.Hunter.Edutainment-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Edutainment App";
+			};
+			name = Debug;
+		};
+		3FDBE6232ECCC48700A9EEC9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "me.Forshee.Hunter.Edutainment-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Edutainment App";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3FDBE5F52ECCC48500A9EEC9 /* Build configuration list for PBXProject "Edutainment App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FDBE6192ECCC48700A9EEC9 /* Debug */,
+				3FDBE61A2ECCC48700A9EEC9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3FDBE61B2ECCC48700A9EEC9 /* Build configuration list for PBXNativeTarget "Edutainment App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FDBE61C2ECCC48700A9EEC9 /* Debug */,
+				3FDBE61D2ECCC48700A9EEC9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3FDBE61E2ECCC48700A9EEC9 /* Build configuration list for PBXNativeTarget "Edutainment AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FDBE61F2ECCC48700A9EEC9 /* Debug */,
+				3FDBE6202ECCC48700A9EEC9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3FDBE6212ECCC48700A9EEC9 /* Build configuration list for PBXNativeTarget "Edutainment AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FDBE6222ECCC48700A9EEC9 /* Debug */,
+				3FDBE6232ECCC48700A9EEC9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3FDBE5F22ECCC48500A9EEC9 /* Project object */;
+}
